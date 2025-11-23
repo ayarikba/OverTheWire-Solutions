@@ -1,13 +1,7 @@
 #!/bin/bash
 
-i=0
+
+cat data.txt 2>/dev/null  | grep "millionth"
 
 
-while IFS= read -r line; do  
-    i=$((i+1));
-    if [ "$i" -eq 1000 ]; then
-        echo "$line"
-        fi 
-done < data.txt
-
-echo "$i"
+strings data.txt | grep '='
